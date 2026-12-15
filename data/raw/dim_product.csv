@@ -1,0 +1,241 @@
+Product_ID,Product_Name,Product_Category,Product_Subcategory,Product_Price,Supplier,Warranty_Months,Is_Fragile
+PRD-0001,Smartphones Model 01,Electronics,Smartphones,45280,Astra Devices,12,Yes
+PRD-0002,Smartphones Model 02,Electronics,Smartphones,48920,Astra Devices,12,Yes
+PRD-0003,Smartphones Model 03,Electronics,Smartphones,41990,Apex ElectroTech,12,Yes
+PRD-0004,Smartphones Model 04,Electronics,Smartphones,53950,Apex ElectroTech,12,Yes
+PRD-0005,Smartphones Model 05,Electronics,Smartphones,44730,Zenith Tech Supply,12,Yes
+PRD-0006,Smartphones Model 06,Electronics,Smartphones,17510,Zenith Tech Supply,12,Yes
+PRD-0007,Smartphones Model 07,Electronics,Smartphones,31370,Astra Devices,12,Yes
+PRD-0008,Smartphones Model 08,Electronics,Smartphones,51850,Astra Devices,12,Yes
+PRD-0009,Smartphones Model 09,Electronics,Smartphones,39690,Astra Devices,12,Yes
+PRD-0010,Smartphones Model 10,Electronics,Smartphones,31070,Zenith Tech Supply,12,Yes
+PRD-0011,Smartphones Model 11,Electronics,Smartphones,21770,Apex ElectroTech,12,Yes
+PRD-0012,Smartphones Model 12,Electronics,Smartphones,14740,Astra Devices,12,Yes
+PRD-0013,Audio & Headphones Model 01,Electronics,Audio & Headphones,8070,Apex ElectroTech,12,Yes
+PRD-0014,Audio & Headphones Model 02,Electronics,Audio & Headphones,7490,Astra Devices,12,Yes
+PRD-0015,Audio & Headphones Model 03,Electronics,Audio & Headphones,4140,Apex ElectroTech,12,Yes
+PRD-0016,Audio & Headphones Model 04,Electronics,Audio & Headphones,8610,Zenith Tech Supply,12,Yes
+PRD-0017,Audio & Headphones Model 05,Electronics,Audio & Headphones,7660,Zenith Tech Supply,12,Yes
+PRD-0018,Audio & Headphones Model 06,Electronics,Audio & Headphones,5070,Apex ElectroTech,12,Yes
+PRD-0019,Audio & Headphones Model 07,Electronics,Audio & Headphones,1560,Astra Devices,12,Yes
+PRD-0020,Audio & Headphones Model 08,Electronics,Audio & Headphones,6870,Apex ElectroTech,12,Yes
+PRD-0021,Audio & Headphones Model 09,Electronics,Audio & Headphones,7380,Astra Devices,12,Yes
+PRD-0022,Audio & Headphones Model 10,Electronics,Audio & Headphones,3900,Zenith Tech Supply,12,Yes
+PRD-0023,Audio & Headphones Model 11,Electronics,Audio & Headphones,4270,Apex ElectroTech,12,Yes
+PRD-0024,Audio & Headphones Model 12,Electronics,Audio & Headphones,2770,Astra Devices,12,Yes
+PRD-0025,Laptops & Tablets Model 01,Electronics,Laptops & Tablets,31930,Zenith Tech Supply,24,Yes
+PRD-0026,Laptops & Tablets Model 02,Electronics,Laptops & Tablets,37840,Astra Devices,24,Yes
+PRD-0027,Laptops & Tablets Model 03,Electronics,Laptops & Tablets,64860,Zenith Tech Supply,24,Yes
+PRD-0028,Laptops & Tablets Model 04,Electronics,Laptops & Tablets,74790,Astra Devices,24,Yes
+PRD-0029,Laptops & Tablets Model 05,Electronics,Laptops & Tablets,66720,Apex ElectroTech,24,Yes
+PRD-0030,Laptops & Tablets Model 06,Electronics,Laptops & Tablets,74770,Apex ElectroTech,24,Yes
+PRD-0031,Laptops & Tablets Model 07,Electronics,Laptops & Tablets,73090,Zenith Tech Supply,24,Yes
+PRD-0032,Laptops & Tablets Model 08,Electronics,Laptops & Tablets,41590,Astra Devices,24,Yes
+PRD-0033,Laptops & Tablets Model 09,Electronics,Laptops & Tablets,65630,Astra Devices,24,Yes
+PRD-0034,Laptops & Tablets Model 10,Electronics,Laptops & Tablets,36190,Apex ElectroTech,24,Yes
+PRD-0035,Laptops & Tablets Model 11,Electronics,Laptops & Tablets,24450,Zenith Tech Supply,24,Yes
+PRD-0036,Laptops & Tablets Model 12,Electronics,Laptops & Tablets,64560,Zenith Tech Supply,24,Yes
+PRD-0037,Smartwatches Model 01,Electronics,Smartwatches,13430,Apex ElectroTech,12,Yes
+PRD-0038,Smartwatches Model 02,Electronics,Smartwatches,9610,Zenith Tech Supply,12,Yes
+PRD-0039,Smartwatches Model 03,Electronics,Smartwatches,11320,Apex ElectroTech,12,Yes
+PRD-0040,Smartwatches Model 04,Electronics,Smartwatches,4280,Apex ElectroTech,12,Yes
+PRD-0041,Smartwatches Model 05,Electronics,Smartwatches,12860,Astra Devices,12,Yes
+PRD-0042,Smartwatches Model 06,Electronics,Smartwatches,11260,Astra Devices,12,Yes
+PRD-0043,Smartwatches Model 07,Electronics,Smartwatches,14360,Astra Devices,12,Yes
+PRD-0044,Smartwatches Model 08,Electronics,Smartwatches,11080,Astra Devices,12,Yes
+PRD-0045,Smartwatches Model 09,Electronics,Smartwatches,11170,Zenith Tech Supply,12,Yes
+PRD-0046,Smartwatches Model 10,Electronics,Smartwatches,2980,Apex ElectroTech,12,Yes
+PRD-0047,Smartwatches Model 11,Electronics,Smartwatches,9270,Zenith Tech Supply,12,Yes
+PRD-0048,Smartwatches Model 12,Electronics,Smartwatches,8830,Apex ElectroTech,12,Yes
+PRD-0049,Men Apparel Model 01,Fashion,Men Apparel,3090,Vastra Creations,0,No
+PRD-0050,Men Apparel Model 02,Fashion,Men Apparel,860,Vastra Creations,0,No
+PRD-0051,Men Apparel Model 03,Fashion,Men Apparel,1490,UrbanTrend India,0,No
+PRD-0052,Men Apparel Model 04,Fashion,Men Apparel,2550,Vastra Creations,0,No
+PRD-0053,Men Apparel Model 05,Fashion,Men Apparel,2260,Kaveri Textiles,0,No
+PRD-0054,Men Apparel Model 06,Fashion,Men Apparel,2560,UrbanTrend India,0,No
+PRD-0055,Men Apparel Model 07,Fashion,Men Apparel,1840,Kaveri Textiles,0,No
+PRD-0056,Men Apparel Model 08,Fashion,Men Apparel,1170,UrbanTrend India,0,No
+PRD-0057,Men Apparel Model 09,Fashion,Men Apparel,760,Vastra Creations,0,No
+PRD-0058,Men Apparel Model 10,Fashion,Men Apparel,2720,Vastra Creations,0,No
+PRD-0059,Men Apparel Model 11,Fashion,Men Apparel,1990,UrbanTrend India,0,No
+PRD-0060,Men Apparel Model 12,Fashion,Men Apparel,2100,Vastra Creations,0,No
+PRD-0061,Women Apparel Model 01,Fashion,Women Apparel,1360,Kaveri Textiles,0,No
+PRD-0062,Women Apparel Model 02,Fashion,Women Apparel,2450,UrbanTrend India,0,No
+PRD-0063,Women Apparel Model 03,Fashion,Women Apparel,2210,Vastra Creations,0,No
+PRD-0064,Women Apparel Model 04,Fashion,Women Apparel,3130,Vastra Creations,0,No
+PRD-0065,Women Apparel Model 05,Fashion,Women Apparel,2140,UrbanTrend India,0,No
+PRD-0066,Women Apparel Model 06,Fashion,Women Apparel,1240,Vastra Creations,0,No
+PRD-0067,Women Apparel Model 07,Fashion,Women Apparel,4360,Kaveri Textiles,0,No
+PRD-0068,Women Apparel Model 08,Fashion,Women Apparel,3390,UrbanTrend India,0,No
+PRD-0069,Women Apparel Model 09,Fashion,Women Apparel,1780,UrbanTrend India,0,No
+PRD-0070,Women Apparel Model 10,Fashion,Women Apparel,3680,UrbanTrend India,0,No
+PRD-0071,Women Apparel Model 11,Fashion,Women Apparel,3450,UrbanTrend India,0,No
+PRD-0072,Women Apparel Model 12,Fashion,Women Apparel,1810,Kaveri Textiles,0,No
+PRD-0073,Footwear Model 01,Fashion,Footwear,1380,Kaveri Textiles,6,No
+PRD-0074,Footwear Model 02,Fashion,Footwear,2820,UrbanTrend India,6,No
+PRD-0075,Footwear Model 03,Fashion,Footwear,1810,UrbanTrend India,6,No
+PRD-0076,Footwear Model 04,Fashion,Footwear,3320,Vastra Creations,6,No
+PRD-0077,Footwear Model 05,Fashion,Footwear,1710,Kaveri Textiles,6,No
+PRD-0078,Footwear Model 06,Fashion,Footwear,4030,UrbanTrend India,6,No
+PRD-0079,Footwear Model 07,Fashion,Footwear,3880,Kaveri Textiles,6,No
+PRD-0080,Footwear Model 08,Fashion,Footwear,3510,Kaveri Textiles,6,No
+PRD-0081,Footwear Model 09,Fashion,Footwear,3340,Vastra Creations,6,No
+PRD-0082,Footwear Model 10,Fashion,Footwear,1340,Kaveri Textiles,6,No
+PRD-0083,Footwear Model 11,Fashion,Footwear,2660,UrbanTrend India,6,No
+PRD-0084,Footwear Model 12,Fashion,Footwear,2970,Vastra Creations,6,No
+PRD-0085,Ethnic Wear Model 01,Fashion,Ethnic Wear,3310,Kaveri Textiles,0,No
+PRD-0086,Ethnic Wear Model 02,Fashion,Ethnic Wear,2070,Vastra Creations,0,No
+PRD-0087,Ethnic Wear Model 03,Fashion,Ethnic Wear,4730,UrbanTrend India,0,No
+PRD-0088,Ethnic Wear Model 04,Fashion,Ethnic Wear,6590,Vastra Creations,0,No
+PRD-0089,Ethnic Wear Model 05,Fashion,Ethnic Wear,4690,Kaveri Textiles,0,No
+PRD-0090,Ethnic Wear Model 06,Fashion,Ethnic Wear,4750,Kaveri Textiles,0,No
+PRD-0091,Ethnic Wear Model 07,Fashion,Ethnic Wear,1620,Vastra Creations,0,No
+PRD-0092,Ethnic Wear Model 08,Fashion,Ethnic Wear,4150,UrbanTrend India,0,No
+PRD-0093,Ethnic Wear Model 09,Fashion,Ethnic Wear,5800,Vastra Creations,0,No
+PRD-0094,Ethnic Wear Model 10,Fashion,Ethnic Wear,4180,Vastra Creations,0,No
+PRD-0095,Ethnic Wear Model 11,Fashion,Ethnic Wear,4200,Kaveri Textiles,0,No
+PRD-0096,Ethnic Wear Model 12,Fashion,Ethnic Wear,4640,UrbanTrend India,0,No
+PRD-0097,Kitchen Appliances Model 01,Home Appliances,Kitchen Appliances,7810,PrimeSource Retail,12,Yes
+PRD-0098,Kitchen Appliances Model 02,Home Appliances,Kitchen Appliances,6010,Nova Homeware,12,Yes
+PRD-0099,Kitchen Appliances Model 03,Home Appliances,Kitchen Appliances,8410,PrimeSource Retail,12,Yes
+PRD-0100,Kitchen Appliances Model 04,Home Appliances,Kitchen Appliances,2070,Apex ElectroTech,12,Yes
+PRD-0101,Kitchen Appliances Model 05,Home Appliances,Kitchen Appliances,12290,Nova Homeware,12,Yes
+PRD-0102,Kitchen Appliances Model 06,Home Appliances,Kitchen Appliances,3580,PrimeSource Retail,12,Yes
+PRD-0103,Kitchen Appliances Model 07,Home Appliances,Kitchen Appliances,8840,Nova Homeware,12,Yes
+PRD-0104,Kitchen Appliances Model 08,Home Appliances,Kitchen Appliances,10340,Nova Homeware,12,Yes
+PRD-0105,Kitchen Appliances Model 09,Home Appliances,Kitchen Appliances,5370,Nova Homeware,12,Yes
+PRD-0106,Kitchen Appliances Model 10,Home Appliances,Kitchen Appliances,11030,Apex ElectroTech,12,Yes
+PRD-0107,Kitchen Appliances Model 11,Home Appliances,Kitchen Appliances,11560,Nova Homeware,12,Yes
+PRD-0108,Kitchen Appliances Model 12,Home Appliances,Kitchen Appliances,13430,Nova Homeware,12,Yes
+PRD-0109,Air & Cooling Model 01,Home Appliances,Air & Cooling,9830,Nova Homeware,24,Yes
+PRD-0110,Air & Cooling Model 02,Home Appliances,Air & Cooling,19180,Nova Homeware,24,Yes
+PRD-0111,Air & Cooling Model 03,Home Appliances,Air & Cooling,13880,Nova Homeware,24,Yes
+PRD-0112,Air & Cooling Model 04,Home Appliances,Air & Cooling,26480,PrimeSource Retail,24,Yes
+PRD-0113,Air & Cooling Model 05,Home Appliances,Air & Cooling,12330,Nova Homeware,24,Yes
+PRD-0114,Air & Cooling Model 06,Home Appliances,Air & Cooling,11580,PrimeSource Retail,24,Yes
+PRD-0115,Air & Cooling Model 07,Home Appliances,Air & Cooling,18030,PrimeSource Retail,24,Yes
+PRD-0116,Air & Cooling Model 08,Home Appliances,Air & Cooling,30160,Nova Homeware,24,Yes
+PRD-0117,Air & Cooling Model 09,Home Appliances,Air & Cooling,7940,Apex ElectroTech,24,Yes
+PRD-0118,Air & Cooling Model 10,Home Appliances,Air & Cooling,15730,Nova Homeware,24,Yes
+PRD-0119,Air & Cooling Model 11,Home Appliances,Air & Cooling,31780,Nova Homeware,24,Yes
+PRD-0120,Air & Cooling Model 12,Home Appliances,Air & Cooling,24760,PrimeSource Retail,24,Yes
+PRD-0121,Cleaning Devices Model 01,Home Appliances,Cleaning Devices,16750,Nova Homeware,12,Yes
+PRD-0122,Cleaning Devices Model 02,Home Appliances,Cleaning Devices,10800,PrimeSource Retail,12,Yes
+PRD-0123,Cleaning Devices Model 03,Home Appliances,Cleaning Devices,7550,Nova Homeware,12,Yes
+PRD-0124,Cleaning Devices Model 04,Home Appliances,Cleaning Devices,13090,PrimeSource Retail,12,Yes
+PRD-0125,Cleaning Devices Model 05,Home Appliances,Cleaning Devices,8480,PrimeSource Retail,12,Yes
+PRD-0126,Cleaning Devices Model 06,Home Appliances,Cleaning Devices,14450,Nova Homeware,12,Yes
+PRD-0127,Cleaning Devices Model 07,Home Appliances,Cleaning Devices,6700,Nova Homeware,12,Yes
+PRD-0128,Cleaning Devices Model 08,Home Appliances,Cleaning Devices,6360,PrimeSource Retail,12,Yes
+PRD-0129,Cleaning Devices Model 09,Home Appliances,Cleaning Devices,4460,Nova Homeware,12,Yes
+PRD-0130,Cleaning Devices Model 10,Home Appliances,Cleaning Devices,4950,PrimeSource Retail,12,Yes
+PRD-0131,Cleaning Devices Model 11,Home Appliances,Cleaning Devices,5370,Apex ElectroTech,12,Yes
+PRD-0132,Cleaning Devices Model 12,Home Appliances,Cleaning Devices,16490,Apex ElectroTech,12,Yes
+PRD-0133,Skincare Model 01,Beauty & Personal Care,Skincare,770,GlowCraft Labs,0,Yes
+PRD-0134,Skincare Model 02,Beauty & Personal Care,Skincare,2020,GlowCraft Labs,0,Yes
+PRD-0135,Skincare Model 03,Beauty & Personal Care,Skincare,2440,GlowCraft Labs,0,Yes
+PRD-0136,Skincare Model 04,Beauty & Personal Care,Skincare,660,Pristine Care,0,Yes
+PRD-0137,Skincare Model 05,Beauty & Personal Care,Skincare,380,GlowCraft Labs,0,Yes
+PRD-0138,Skincare Model 06,Beauty & Personal Care,Skincare,630,GlowCraft Labs,0,Yes
+PRD-0139,Skincare Model 07,Beauty & Personal Care,Skincare,1810,Pristine Care,0,Yes
+PRD-0140,Skincare Model 08,Beauty & Personal Care,Skincare,1440,GlowCraft Labs,0,Yes
+PRD-0141,Skincare Model 09,Beauty & Personal Care,Skincare,1840,Pristine Care,0,Yes
+PRD-0142,Skincare Model 10,Beauty & Personal Care,Skincare,780,Pristine Care,0,Yes
+PRD-0143,Skincare Model 11,Beauty & Personal Care,Skincare,2080,GlowCraft Labs,0,Yes
+PRD-0144,Skincare Model 12,Beauty & Personal Care,Skincare,1940,Pristine Care,0,Yes
+PRD-0145,Cosmetics Model 01,Beauty & Personal Care,Cosmetics,740,GlowCraft Labs,0,Yes
+PRD-0146,Cosmetics Model 02,Beauty & Personal Care,Cosmetics,2810,GlowCraft Labs,0,Yes
+PRD-0147,Cosmetics Model 03,Beauty & Personal Care,Cosmetics,1430,Pristine Care,0,Yes
+PRD-0148,Cosmetics Model 04,Beauty & Personal Care,Cosmetics,1670,GlowCraft Labs,0,Yes
+PRD-0149,Cosmetics Model 05,Beauty & Personal Care,Cosmetics,2120,GlowCraft Labs,0,Yes
+PRD-0150,Cosmetics Model 06,Beauty & Personal Care,Cosmetics,1140,Pristine Care,0,Yes
+PRD-0151,Cosmetics Model 07,Beauty & Personal Care,Cosmetics,2800,GlowCraft Labs,0,Yes
+PRD-0152,Cosmetics Model 08,Beauty & Personal Care,Cosmetics,1840,GlowCraft Labs,0,Yes
+PRD-0153,Cosmetics Model 09,Beauty & Personal Care,Cosmetics,2050,Pristine Care,0,Yes
+PRD-0154,Cosmetics Model 10,Beauty & Personal Care,Cosmetics,760,GlowCraft Labs,0,Yes
+PRD-0155,Cosmetics Model 11,Beauty & Personal Care,Cosmetics,1490,GlowCraft Labs,0,Yes
+PRD-0156,Cosmetics Model 12,Beauty & Personal Care,Cosmetics,1950,Pristine Care,0,Yes
+PRD-0157,Grooming Devices Model 01,Beauty & Personal Care,Grooming Devices,4730,Pristine Care,12,No
+PRD-0158,Grooming Devices Model 02,Beauty & Personal Care,Grooming Devices,2870,Pristine Care,12,No
+PRD-0159,Grooming Devices Model 03,Beauty & Personal Care,Grooming Devices,4140,Pristine Care,12,No
+PRD-0160,Grooming Devices Model 04,Beauty & Personal Care,Grooming Devices,1440,GlowCraft Labs,12,No
+PRD-0161,Grooming Devices Model 05,Beauty & Personal Care,Grooming Devices,4320,GlowCraft Labs,12,No
+PRD-0162,Grooming Devices Model 06,Beauty & Personal Care,Grooming Devices,1930,Pristine Care,12,No
+PRD-0163,Grooming Devices Model 07,Beauty & Personal Care,Grooming Devices,3120,Pristine Care,12,No
+PRD-0164,Grooming Devices Model 08,Beauty & Personal Care,Grooming Devices,4470,Pristine Care,12,No
+PRD-0165,Grooming Devices Model 09,Beauty & Personal Care,Grooming Devices,3410,GlowCraft Labs,12,No
+PRD-0166,Grooming Devices Model 10,Beauty & Personal Care,Grooming Devices,2500,GlowCraft Labs,12,No
+PRD-0167,Grooming Devices Model 11,Beauty & Personal Care,Grooming Devices,2700,GlowCraft Labs,12,No
+PRD-0168,Grooming Devices Model 12,Beauty & Personal Care,Grooming Devices,4470,Pristine Care,12,No
+PRD-0169,Watches & Bags Model 01,Accessories,Watches & Bags,3440,UrbanTrend India,12,No
+PRD-0170,Watches & Bags Model 02,Accessories,Watches & Bags,2220,Metro Accessories,12,No
+PRD-0171,Watches & Bags Model 03,Accessories,Watches & Bags,5080,PrimeSource Retail,12,No
+PRD-0172,Watches & Bags Model 04,Accessories,Watches & Bags,1490,PrimeSource Retail,12,No
+PRD-0173,Watches & Bags Model 05,Accessories,Watches & Bags,1270,UrbanTrend India,12,No
+PRD-0174,Watches & Bags Model 06,Accessories,Watches & Bags,1720,UrbanTrend India,12,No
+PRD-0175,Watches & Bags Model 07,Accessories,Watches & Bags,5520,Metro Accessories,12,No
+PRD-0176,Watches & Bags Model 08,Accessories,Watches & Bags,1700,Metro Accessories,12,No
+PRD-0177,Watches & Bags Model 09,Accessories,Watches & Bags,6060,UrbanTrend India,12,No
+PRD-0178,Watches & Bags Model 10,Accessories,Watches & Bags,2490,Metro Accessories,12,No
+PRD-0179,Watches & Bags Model 11,Accessories,Watches & Bags,1760,UrbanTrend India,12,No
+PRD-0180,Watches & Bags Model 12,Accessories,Watches & Bags,1020,Metro Accessories,12,No
+PRD-0181,Eyewear Model 01,Accessories,Eyewear,880,Metro Accessories,6,Yes
+PRD-0182,Eyewear Model 02,Accessories,Eyewear,880,Metro Accessories,6,Yes
+PRD-0183,Eyewear Model 03,Accessories,Eyewear,2650,UrbanTrend India,6,Yes
+PRD-0184,Eyewear Model 04,Accessories,Eyewear,2000,PrimeSource Retail,6,Yes
+PRD-0185,Eyewear Model 05,Accessories,Eyewear,1750,PrimeSource Retail,6,Yes
+PRD-0186,Eyewear Model 06,Accessories,Eyewear,3590,UrbanTrend India,6,Yes
+PRD-0187,Eyewear Model 07,Accessories,Eyewear,3510,UrbanTrend India,6,Yes
+PRD-0188,Eyewear Model 08,Accessories,Eyewear,1300,Metro Accessories,6,Yes
+PRD-0189,Eyewear Model 09,Accessories,Eyewear,1480,Metro Accessories,6,Yes
+PRD-0190,Eyewear Model 10,Accessories,Eyewear,2580,Metro Accessories,6,Yes
+PRD-0191,Eyewear Model 11,Accessories,Eyewear,2070,Metro Accessories,6,Yes
+PRD-0192,Eyewear Model 12,Accessories,Eyewear,1930,Metro Accessories,6,Yes
+PRD-0193,Mobile Accessories Model 01,Accessories,Mobile Accessories,1190,PrimeSource Retail,6,No
+PRD-0194,Mobile Accessories Model 02,Accessories,Mobile Accessories,1720,Metro Accessories,6,No
+PRD-0195,Mobile Accessories Model 03,Accessories,Mobile Accessories,390,UrbanTrend India,6,No
+PRD-0196,Mobile Accessories Model 04,Accessories,Mobile Accessories,470,PrimeSource Retail,6,No
+PRD-0197,Mobile Accessories Model 05,Accessories,Mobile Accessories,1730,PrimeSource Retail,6,No
+PRD-0198,Mobile Accessories Model 06,Accessories,Mobile Accessories,1960,PrimeSource Retail,6,No
+PRD-0199,Mobile Accessories Model 07,Accessories,Mobile Accessories,1660,UrbanTrend India,6,No
+PRD-0200,Mobile Accessories Model 08,Accessories,Mobile Accessories,1390,PrimeSource Retail,6,No
+PRD-0201,Mobile Accessories Model 09,Accessories,Mobile Accessories,1620,PrimeSource Retail,6,No
+PRD-0202,Mobile Accessories Model 10,Accessories,Mobile Accessories,1210,Metro Accessories,6,No
+PRD-0203,Mobile Accessories Model 11,Accessories,Mobile Accessories,1170,PrimeSource Retail,6,No
+PRD-0204,Mobile Accessories Model 12,Accessories,Mobile Accessories,1090,PrimeSource Retail,6,No
+PRD-0205,Bedding & Decor Model 01,Home & Living,Bedding & Decor,1910,Nova Homeware,0,No
+PRD-0206,Bedding & Decor Model 02,Home & Living,Bedding & Decor,1500,Nova Homeware,0,No
+PRD-0207,Bedding & Decor Model 03,Home & Living,Bedding & Decor,1070,Aura Living,0,No
+PRD-0208,Bedding & Decor Model 04,Home & Living,Bedding & Decor,2020,Aura Living,0,No
+PRD-0209,Bedding & Decor Model 05,Home & Living,Bedding & Decor,1390,Aura Living,0,No
+PRD-0210,Bedding & Decor Model 06,Home & Living,Bedding & Decor,1840,Aura Living,0,No
+PRD-0211,Bedding & Decor Model 07,Home & Living,Bedding & Decor,1710,Aura Living,0,No
+PRD-0212,Bedding & Decor Model 08,Home & Living,Bedding & Decor,2930,Aura Living,0,No
+PRD-0213,Bedding & Decor Model 09,Home & Living,Bedding & Decor,1610,Nova Homeware,0,No
+PRD-0214,Bedding & Decor Model 10,Home & Living,Bedding & Decor,3710,Nova Homeware,0,No
+PRD-0215,Bedding & Decor Model 11,Home & Living,Bedding & Decor,2230,Nova Homeware,0,No
+PRD-0216,Bedding & Decor Model 12,Home & Living,Bedding & Decor,2420,Aura Living,0,No
+PRD-0217,Lighting Model 01,Home & Living,Lighting,3040,Aura Living,12,Yes
+PRD-0218,Lighting Model 02,Home & Living,Lighting,2910,Nova Homeware,12,Yes
+PRD-0219,Lighting Model 03,Home & Living,Lighting,2100,Nova Homeware,12,Yes
+PRD-0220,Lighting Model 04,Home & Living,Lighting,1360,Nova Homeware,12,Yes
+PRD-0221,Lighting Model 05,Home & Living,Lighting,2700,Aura Living,12,Yes
+PRD-0222,Lighting Model 06,Home & Living,Lighting,2580,Aura Living,12,Yes
+PRD-0223,Lighting Model 07,Home & Living,Lighting,3080,Nova Homeware,12,Yes
+PRD-0224,Lighting Model 08,Home & Living,Lighting,2340,Aura Living,12,Yes
+PRD-0225,Lighting Model 09,Home & Living,Lighting,780,Nova Homeware,12,Yes
+PRD-0226,Lighting Model 10,Home & Living,Lighting,750,Nova Homeware,12,Yes
+PRD-0227,Lighting Model 11,Home & Living,Lighting,3310,Nova Homeware,12,Yes
+PRD-0228,Lighting Model 12,Home & Living,Lighting,3380,Aura Living,12,Yes
+PRD-0229,Storage & Organizers Model 01,Home & Living,Storage & Organizers,2090,Aura Living,0,No
+PRD-0230,Storage & Organizers Model 02,Home & Living,Storage & Organizers,2050,Nova Homeware,0,No
+PRD-0231,Storage & Organizers Model 03,Home & Living,Storage & Organizers,2080,Nova Homeware,0,No
+PRD-0232,Storage & Organizers Model 04,Home & Living,Storage & Organizers,970,Nova Homeware,0,No
+PRD-0233,Storage & Organizers Model 05,Home & Living,Storage & Organizers,1660,Aura Living,0,No
+PRD-0234,Storage & Organizers Model 06,Home & Living,Storage & Organizers,1710,Aura Living,0,No
+PRD-0235,Storage & Organizers Model 07,Home & Living,Storage & Organizers,800,Aura Living,0,No
+PRD-0236,Storage & Organizers Model 08,Home & Living,Storage & Organizers,1620,Nova Homeware,0,No
+PRD-0237,Storage & Organizers Model 09,Home & Living,Storage & Organizers,1400,Nova Homeware,0,No
+PRD-0238,Storage & Organizers Model 10,Home & Living,Storage & Organizers,2020,Nova Homeware,0,No
+PRD-0239,Storage & Organizers Model 11,Home & Living,Storage & Organizers,2090,Nova Homeware,0,No
+PRD-0240,Storage & Organizers Model 12,Home & Living,Storage & Organizers,1680,Aura Living,0,No

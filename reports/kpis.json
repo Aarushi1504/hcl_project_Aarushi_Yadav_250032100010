@@ -1,0 +1,59 @@
+{
+  "total_orders": 62000,
+  "total_products_sold": 90590,
+  "total_sales_value_inr": 782538620.0,
+  "total_return_requests": 17405,
+  "returned_units": 21394,
+  "return_rate_pct": 23.62,
+  "total_refund_amount_inr": 106946180.0,
+  "avg_refund_amount_inr": 11521.89,
+  "completed_refund_count": 9282,
+  "approved_return_count": 12178,
+  "refund_completion_rate_pct": 76.22,
+  "return_approval_rate_pct": 87.36,
+  "avg_days_to_refund": 6.95,
+  "avg_days_to_return": 9.83,
+  "return_value_pct": 13.67,
+  "latest_monthly_return_growth_pct": 18.17,
+  "category_return_rates_pct": {
+    "Accessories": 21.48,
+    "Beauty & Personal Care": 12.39,
+    "Electronics": 25.73,
+    "Fashion": 39.34,
+    "Home & Living": 14.47,
+    "Home Appliances": 22.18
+  },
+  "highest_return_volume_category": "Fashion",
+  "highest_return_rate_category": "Fashion",
+  "lowest_return_rate_category": "Beauty & Personal Care",
+  "top_return_reason": "Product Not as Expected",
+  "top_return_reason_share_pct": 20.91,
+  "top_return_region": "East",
+  "exploratory_baseline_model": {
+    "note": "Exploratory synthetic pattern model (LogisticRegression, class_weight=balanced). Not for real-world prediction.",
+    "rejection_precision": 0.191,
+    "rejection_recall": 0.455,
+    "top_associated_features": [
+      {
+        "feature": "cat__Return_Reason_Size or Fit Issue",
+        "coef": 0.678
+      },
+      {
+        "feature": "cat__Product_Condition_Damaged",
+        "coef": 0.648
+      },
+      {
+        "feature": "cat__Return_Reason_Damaged During Delivery",
+        "coef": -0.64
+      },
+      {
+        "feature": "cat__Product_Condition_Not Inspected",
+        "coef": 0.573
+      },
+      {
+        "feature": "cat__Product_Condition_Unopened",
+        "coef": -0.349
+      }
+    ]
+  }
+}

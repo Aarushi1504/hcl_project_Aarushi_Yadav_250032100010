@@ -1,0 +1,11 @@
+Step,Table,Issue_Detected,Records_Affected,Remediation_Action,Status
+1,fact_product_return,Duplicate Return_ID records,120,Dropped exact duplicate Return_ID rows keeping first occurrence.,Resolved
+2,fact_product_return,"Orphan foreign keys (Order_ID, Product_ID, Customer_ID, Region_ID, Reason_ID)",60,Excluded orphan records that violate foreign-key constraints.,Resolved
+3,fact_product_return,Inconsistent Product_Category casing/whitespace/spelling,240,Normalized whitespace/casing and mapped variants to 6 canonical categories.,Resolved
+4,fact_product_return,Invalid Return_Status values,35,Excluded records with unrecognized Return_Status outside canonical domain.,Resolved
+5,fact_product_return,Invalid Sales_Channel values,35,Backfilled Sales_Channel from authoritative DIM_ORDER table.,Resolved
+6,fact_product_return,"Missing Supplier, Customer_Segment, and Product_Condition",368,Backfilled Supplier/Customer_Segment from dimensions; labeled missing condition as 'Not Inspected'.,Resolved
+7,fact_product_return,Non-ISO date formats in Return_Date,199,Parsed mixed DD/MM/YYYY and DD-Mon-YYYY strings and standardized to ISO YYYY-MM-DD.,Resolved
+8,fact_product_return,Negative Days_To_Return / Days_To_Refund & extreme Days_To_Refund (>60),144,Recomputed Days_To_Return from dates; replaced invalid/extreme completed Days_To_Refund with median (7 days); preserved legitimate NULLs for non-completed refunds.,Resolved
+9,fact_product_return,Invalid numeric values & extreme Refund_Amount outliers,195,"Restored Product_Price from DIM_PRODUCT, set Quantity>=1, and capped/recomputed Refund_Amount <= Product_Price * Quantity.",Resolved
+10,fact_product_return,Inconsistent Is_Expedited_Refund boolean encodings,299,"Standardized all variants (Y/N, 1/0, yes/no, TRUE/false) to 'Yes'/'No'.",Resolved

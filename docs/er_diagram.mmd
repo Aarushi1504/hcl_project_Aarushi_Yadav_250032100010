@@ -1,0 +1,99 @@
+erDiagram
+    DIM_PRODUCT ||--o{ FACT_PRODUCT_RETURN : "has returns"
+    DIM_CUSTOMER ||--o{ FACT_PRODUCT_RETURN : "initiates"
+    DIM_REGION ||--o{ FACT_PRODUCT_RETURN : "located in"
+    DIM_RETURN_REASON ||--o{ FACT_PRODUCT_RETURN : "categorized by"
+    DIM_ORDER ||--o{ FACT_PRODUCT_RETURN : "generates"
+    DIM_DATE ||--o{ DIM_ORDER : "placed on"
+    DIM_CUSTOMER ||--o{ DIM_ORDER : "places"
+    DIM_REGION ||--o{ DIM_CUSTOMER : "resides in"
+
+    FACT_PRODUCT_RETURN {
+        VARCHAR2 Return_ID PK
+        VARCHAR2 Order_ID FK
+        VARCHAR2 Product_ID FK
+        VARCHAR2 Customer_ID FK
+        VARCHAR2 Region_ID FK
+        VARCHAR2 Reason_ID FK
+        DATE Return_Date
+        DATE Purchase_Date
+        VARCHAR2 Product_Category
+        VARCHAR2 Product_Subcategory
+        NUMBER Product_Price
+        NUMBER Quantity
+        VARCHAR2 Return_Reason
+        VARCHAR2 Return_Status
+        VARCHAR2 Refund_Status
+        NUMBER Refund_Amount
+        NUMBER Order_Value
+        VARCHAR2 Sales_Channel
+        VARCHAR2 Region
+        VARCHAR2 Customer_Segment
+        VARCHAR2 Product_Condition
+        VARCHAR2 Supplier
+        NUMBER Days_To_Return
+        NUMBER Days_To_Refund
+        VARCHAR2 Is_Expedited_Refund
+    }
+
+    DIM_PRODUCT {
+        VARCHAR2 Product_ID PK
+        VARCHAR2 Product_Name
+        VARCHAR2 Product_Category
+        VARCHAR2 Product_Subcategory
+        NUMBER Product_Price
+        VARCHAR2 Supplier
+        NUMBER Warranty_Months
+        VARCHAR2 Is_Fragile
+    }
+
+    DIM_CUSTOMER {
+        VARCHAR2 Customer_ID PK
+        VARCHAR2 Customer_Segment
+        VARCHAR2 Region_ID FK
+        VARCHAR2 Region
+        NUMBER Account_Tenure_Months
+        VARCHAR2 Preferred_Channel
+    }
+
+    DIM_DATE {
+        NUMBER Date_Key PK
+        DATE Full_Date
+        NUMBER Year
+        VARCHAR2 Quarter
+        NUMBER Month_Number
+        VARCHAR2 Month_Name
+        VARCHAR2 Year_Month
+        VARCHAR2 Day_Of_Week
+        VARCHAR2 Is_Weekend
+        VARCHAR2 Festival_Season
+    }
+
+    DIM_REGION {
+        VARCHAR2 Region_ID PK
+        VARCHAR2 Region
+        VARCHAR2 State
+        VARCHAR2 City_Tier
+        VARCHAR2 Logistics_Hub
+    }
+
+    DIM_RETURN_REASON {
+        VARCHAR2 Reason_ID PK
+        VARCHAR2 Return_Reason
+        VARCHAR2 Reason_Category
+        VARCHAR2 Is_Controllable
+    }
+
+    DIM_ORDER {
+        VARCHAR2 Order_ID PK
+        VARCHAR2 Customer_ID FK
+        VARCHAR2 Region_ID FK
+        VARCHAR2 Region
+        VARCHAR2 Primary_Product_ID FK
+        DATE Purchase_Date
+        NUMBER Date_Key FK
+        VARCHAR2 Sales_Channel
+        VARCHAR2 Payment_Method
+        NUMBER Total_Units
+        NUMBER Order_Value
+    }

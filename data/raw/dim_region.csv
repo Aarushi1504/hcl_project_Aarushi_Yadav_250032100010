@@ -1,0 +1,17 @@
+Region_ID,Region,State,City_Tier,Logistics_Hub
+REG-01,North,Delhi,Metro,DEL-HUB
+REG-02,North,Uttar Pradesh,Tier-1,LKO-HUB
+REG-03,North,Haryana,Tier-2,DEL-HUB
+REG-04,North,Punjab,Tier-3,DEL-HUB
+REG-05,South,Karnataka,Metro,BLR-HUB
+REG-06,South,Tamil Nadu,Metro,MAA-HUB
+REG-07,South,Telangana,Tier-1,HYD-HUB
+REG-08,South,Kerala,Tier-2,BLR-HUB
+REG-09,West,Maharashtra,Metro,BOM-HUB
+REG-10,West,Gujarat,Tier-1,AMD-HUB
+REG-11,West,Rajasthan,Tier-2,BOM-HUB
+REG-12,West,Goa,Tier-3,BOM-HUB
+REG-13,East,West Bengal,Metro,CCU-HUB
+REG-14,East,Odisha,Tier-2,CCU-HUB
+REG-15,East,Bihar,Tier-3,CCU-HUB
+REG-16,East,Assam,Tier-3,CCU-HUB

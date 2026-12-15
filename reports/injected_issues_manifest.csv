@@ -1,0 +1,11 @@
+Issue_Type,Target_Table,Affected_Column,Injected_Count,Description,Expected_Cleaning_Rule
+Duplicate Records,fact_product_return.csv,Return_ID,120,Exact duplicate return rows appended.,Drop exact duplicate Return_ID rows keeping first occurrence.
+Missing Values,fact_product_return.csv,"Product_Condition, Supplier, Customer_Segment, Refund_Amount",450,Missing categorical attributes and missing Refund_Amount on completed refunds.,Backfill Supplier/Customer_Segment from dimensions; impute Product_Condition='Not Inspected'; recompute Refund_Amount = Product_Price * Quantity.
+Inconsistent Category Labels,fact_product_return.csv,Product_Category,240,"Mixed casing, trailing spaces, and singular/alternate spellings.","Strip whitespace, standardize casing, and map variants to canonical 6 categories."
+Invalid Categorical Values,fact_product_return.csv,"Return_Status, Sales_Channel",70,Unrecognized Return_Status ('UnknownStatus') and Sales_Channel ('OfflineStore').,Exclude or map invalid Return_Status; backfill Sales_Channel from dim_order.
+Incorrect Date Formats,fact_product_return.csv,Return_Date,200,Mixed DD/MM/YYYY and DD-Mon-YYYY date strings instead of ISO YYYY-MM-DD.,Parse mixed date formats safely and standardize to YYYY-MM-DD.
+Negative or Impossible Durations,fact_product_return.csv,"Days_To_Return, Days_To_Refund",110,Negative turnaround days.,Recompute Days_To_Return from Return_Date - Purchase_Date; set negative Days_To_Refund to median valid turnaround.
+Invalid Numeric Values,fact_product_return.csv,"Product_Price, Refund_Amount, Quantity",75,Negative prices/refunds and zero returned quantity.,Restore Product_Price from dim_product; set Quantity=1 if 0; recompute Refund_Amount.
+Orphan Foreign Keys,fact_product_return.csv,"Product_ID, Customer_ID, Order_ID",60,Foreign keys referencing non-existent dimension/order records.,Quarantine and exclude orphan FK rows to preserve referential integrity; log exclusions.
+Inconsistent Flag Encodings,fact_product_return.csv,Is_Expedited_Refund,300,"Mixed boolean representations (Y/N, 1/0, yes/no, TRUE/false).",Standardize strictly to 'Yes' and 'No'.
+Extreme Outliers,fact_product_return.csv,"Refund_Amount, Days_To_Refund",75,Refund_Amount 15x Order_Value and Days_To_Refund >= 365.,Cap Refund_Amount at Product_Price * Quantity; cap/impute extreme Days_To_Refund (>60) to category median.

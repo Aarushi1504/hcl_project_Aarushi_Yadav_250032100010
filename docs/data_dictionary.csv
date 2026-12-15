@@ -1,0 +1,70 @@
+Table_Name,Column_Name,Data_Type,Description,Example_Value,Validation_Rule,Primary_Key,Foreign_Key,Nullable,Business_Rules
+FACT_PRODUCT_RETURN,Return_ID,VARCHAR2(20),Unique identifier for each return request,RET-000001,Non-null unique pattern RET-XXXXXX,Yes,No,No,One row per returned order item
+FACT_PRODUCT_RETURN,Order_ID,VARCHAR2(20),Associated order identifier,ORD-000123,Must exist in DIM_ORDER,No,Yes (DIM_ORDER),No,Links return to original order
+FACT_PRODUCT_RETURN,Product_ID,VARCHAR2(20),Returned product SKU identifier,PRD-0045,Must exist in DIM_PRODUCT,No,Yes (DIM_PRODUCT),No,Links return to product catalog
+FACT_PRODUCT_RETURN,Customer_ID,VARCHAR2(20),Customer who initiated the return,CUST-00102,Must exist in DIM_CUSTOMER,No,Yes (DIM_CUSTOMER),No,Links return to customer segment
+FACT_PRODUCT_RETURN,Region_ID,VARCHAR2(10),Geographic region identifier,REG-05,Must exist in DIM_REGION,No,Yes (DIM_REGION),No,Links return to zone and city tier
+FACT_PRODUCT_RETURN,Reason_ID,VARCHAR2(10),Standardized return reason identifier,RSN-01,Must exist in DIM_RETURN_REASON,No,Yes (DIM_RETURN_REASON),No,Links return to reason taxonomy
+FACT_PRODUCT_RETURN,Return_Date,DATE,Date when return was requested,2024-11-18,ISO YYYY-MM-DD and >= Purchase_Date,No,No,No,Must be >= Purchase_Date
+FACT_PRODUCT_RETURN,Purchase_Date,DATE,Original order purchase date,2024-11-10,ISO YYYY-MM-DD,No,No,No,Matches DIM_ORDER.Purchase_Date
+FACT_PRODUCT_RETURN,Product_Category,VARCHAR2(50),Canonical product category,Electronics,In 6 canonical categories,No,No,No,Denormalized for fast slicing
+FACT_PRODUCT_RETURN,Product_Subcategory,VARCHAR2(60),Product subcategory,Smartphones,Non-null valid subcategory,No,No,No,Matches DIM_PRODUCT.Product_Subcategory
+FACT_PRODUCT_RETURN,Product_Price,NUMBER(10,2),Unit selling price in INR,15990.00,> 0,No,No,No,Matches DIM_PRODUCT.Product_Price
+FACT_PRODUCT_RETURN,Quantity,NUMBER(5),Units returned in this request,1,Integer >= 1 and <= Total_Units,No,No,No,Cannot exceed ordered units
+FACT_PRODUCT_RETURN,Return_Reason,VARCHAR2(60),Reason stated for return,Defective Product,In 8 canonical return reasons,No,No,No,Matches DIM_RETURN_REASON.Return_Reason
+FACT_PRODUCT_RETURN,Return_Status,VARCHAR2(20),Current lifecycle status of return,Completed,Requested/Pending/Approved/Rejected/Completed/Cancelled,No,No,No,Primary outcome variable
+FACT_PRODUCT_RETURN,Refund_Status,VARCHAR2(20),Financial settlement status,Completed,Pending/Processing/Completed/Rejected/Not Applicable,No,No,No,Secondary outcome variable
+FACT_PRODUCT_RETURN,Refund_Amount,NUMBER(12,2),Monetary refund amount in INR,15990.00,>= 0 and <= Product_Price * Quantity,No,No,No,0 for Rejected/Not Applicable
+FACT_PRODUCT_RETURN,Order_Value,NUMBER(12,2),Total value of parent order in INR,31980.00,> 0,No,No,No,Matches DIM_ORDER.Order_Value
+FACT_PRODUCT_RETURN,Sales_Channel,VARCHAR2(30),Channel where order was placed,Mobile App,Mobile App/Web Portal/Marketplace Partner,No,No,No,Matches DIM_ORDER.Sales_Channel
+FACT_PRODUCT_RETURN,Region,VARCHAR2(20),Geographical zone in India,South,North/South/East/West,No,No,No,Matches DIM_REGION.Region
+FACT_PRODUCT_RETURN,Customer_Segment,VARCHAR2(20),Customer tier,Premium,Regular/Premium/New/VIP,No,No,No,Matches DIM_CUSTOMER.Customer_Segment
+FACT_PRODUCT_RETURN,Product_Condition,VARCHAR2(30),Inspected condition of returned item,Like New,Unopened/Like New/Opened - Good/Damaged/Missing Parts/Not Inspected,No,No,No,Drives inspection approval
+FACT_PRODUCT_RETURN,Supplier,VARCHAR2(60),Product supplier/vendor name,Apex ElectroTech,Non-null valid supplier,No,No,No,Matches DIM_PRODUCT.Supplier
+FACT_PRODUCT_RETURN,Days_To_Return,NUMBER(5),Days between purchase and return request,8,>= 0,No,No,No,Return_Date - Purchase_Date
+FACT_PRODUCT_RETURN,Days_To_Refund,NUMBER(5),Days to complete refund disbursement,4,>= 0 when Refund_Status=Completed else NULL,No,No,Yes,Legitimately NULL if refund not completed
+FACT_PRODUCT_RETURN,Is_Expedited_Refund,VARCHAR2(5),Whether expedited refund applied,Yes,Yes or No,No,No,No,VIP/Premium priority flag
+DIM_PRODUCT,Product_ID,VARCHAR2(20),Unique product SKU ID,PRD-0001,Non-null unique,Yes,No,No,Catalog primary key
+DIM_PRODUCT,Product_Name,VARCHAR2(100),Product display name,Smartphones Model 01,Non-null,No,No,No,Catalog label
+DIM_PRODUCT,Product_Category,VARCHAR2(50),Canonical category,Electronics,In 6 canonical categories,No,No,No,Top-level product grouping
+DIM_PRODUCT,Product_Subcategory,VARCHAR2(60),Subcategory name,Smartphones,Non-null,No,No,No,Second-level product grouping
+DIM_PRODUCT,Product_Price,NUMBER(10,2),Standard unit price in INR,24500.00,> 0,No,No,No,INR unit price
+DIM_PRODUCT,Supplier,VARCHAR2(60),Vendor supplying the SKU,Astra Devices,Non-null,No,No,No,Used for supplier quality KPIs
+DIM_PRODUCT,Warranty_Months,NUMBER(3),Warranty duration in months,12,>= 0,No,No,No,0 for non-warranted items
+DIM_PRODUCT,Is_Fragile,VARCHAR2(5),Fragility indicator,Yes,Yes or No,No,No,No,Indicates transit damage risk
+DIM_CUSTOMER,Customer_ID,VARCHAR2(20),Unique synthetic customer ID,CUST-00001,Non-null unique,Yes,No,No,Customer primary key
+DIM_CUSTOMER,Customer_Segment,VARCHAR2(20),Customer value tier,VIP,Regular/Premium/New/VIP,No,No,No,Drives SLA and retention analysis
+DIM_CUSTOMER,Region_ID,VARCHAR2(10),Customer primary region ID,REG-01,Must exist in DIM_REGION,No,Yes (DIM_REGION),No,Links customer to geography
+DIM_CUSTOMER,Region,VARCHAR2(20),Geographical zone,North,North/South/East/West,No,No,No,Zone label
+DIM_CUSTOMER,Account_Tenure_Months,NUMBER(4),Months since account creation,24,>= 1,No,No,No,Customer tenure
+DIM_CUSTOMER,Preferred_Channel,VARCHAR2(30),Primary shopping channel,Mobile App,Mobile App/Web Portal/Marketplace Partner,No,No,No,Channel preference
+DIM_DATE,Date_Key,NUMBER(8),Surrogate integer date key,20241118,YYYYMMDD format,Yes,No,No,Calendar primary key
+DIM_DATE,Full_Date,DATE,Calendar date,2024-11-18,ISO YYYY-MM-DD unique,No,No,No,Calendar date
+DIM_DATE,Year,NUMBER(4),Calendar year,2024,2024 or 2025,No,No,No,Year grouping
+DIM_DATE,Quarter,VARCHAR2(5),Calendar quarter,Q4,Q1-Q4,No,No,No,Quarter grouping
+DIM_DATE,Month_Number,NUMBER(2),Month number (1-12),11,1 to 12,No,No,No,Numeric month for sorting
+DIM_DATE,Month_Name,VARCHAR2(10),Abbreviated month name,Nov,Jan-Dec,No,No,No,Display month
+DIM_DATE,Year_Month,VARCHAR2(7),Year and month string,2024-11,YYYY-MM,No,No,No,Monthly trend key
+DIM_DATE,Day_Of_Week,VARCHAR2(15),Weekday name,Monday,Monday-Sunday,No,No,No,Day of week
+DIM_DATE,Is_Weekend,VARCHAR2(5),Weekend indicator,No,Yes or No,No,No,No,Saturday/Sunday flag
+DIM_DATE,Festival_Season,VARCHAR2(30),Major Indian retail sale season,Diwali Sale,Diwali Sale/Republic Day Sale/Independence Sale/End of Season Sale/Regular,No,No,No,Seasonality driver
+DIM_REGION,Region_ID,VARCHAR2(10),Unique region/tier ID,REG-01,Non-null unique,Yes,No,No,Region primary key
+DIM_REGION,Region,VARCHAR2(20),Indian geographical zone,North,North/South/East/West,No,No,No,Zone grouping
+DIM_REGION,State,VARCHAR2(40),Indian state name,Delhi,Non-null,No,No,No,State level
+DIM_REGION,City_Tier,VARCHAR2(15),Urbanization tier,Metro,Metro/Tier-1/Tier-2/Tier-3,No,No,No,Logistics complexity tier
+DIM_REGION,Logistics_Hub,VARCHAR2(20),Assigned fulfillment hub,DEL-HUB,Non-null,No,No,No,Hub attribution
+DIM_RETURN_REASON,Reason_ID,VARCHAR2(10),Unique reason code,RSN-01,Non-null unique,Yes,No,No,Reason primary key
+DIM_RETURN_REASON,Return_Reason,VARCHAR2(60),Standardized return reason,Defective Product,8 canonical reasons,No,No,No,Reason label
+DIM_RETURN_REASON,Reason_Category,VARCHAR2(30),High-level reason grouping,Quality,Quality/Logistics/Sizing & Fit/Expectation/Buyer Remorse,No,No,No,Operational grouping
+DIM_RETURN_REASON,Is_Controllable,VARCHAR2(5),Whether ShopSphere/supplier can mitigate,Yes,Yes or No,No,No,No,Actionability flag
+DIM_ORDER,Order_ID,VARCHAR2(20),Unique order identifier,ORD-000001,Non-null unique,Yes,No,No,Order primary key
+DIM_ORDER,Customer_ID,VARCHAR2(20),Ordering customer ID,CUST-00102,Must exist in DIM_CUSTOMER,No,Yes (DIM_CUSTOMER),No,Links order to customer
+DIM_ORDER,Region_ID,VARCHAR2(10),Delivery region ID,REG-05,Must exist in DIM_REGION,No,Yes (DIM_REGION),No,Links order to region
+DIM_ORDER,Region,VARCHAR2(20),Delivery zone,South,North/South/East/West,No,No,No,Zone label
+DIM_ORDER,Primary_Product_ID,VARCHAR2(20),Primary product SKU in order,PRD-0045,Must exist in DIM_PRODUCT,No,Yes (DIM_PRODUCT),No,Product reference
+DIM_ORDER,Purchase_Date,DATE,Order placement date,2024-11-10,ISO YYYY-MM-DD,No,No,No,Order date
+DIM_ORDER,Date_Key,NUMBER(8),Foreign key to DIM_DATE,20241110,Must exist in DIM_DATE,No,Yes (DIM_DATE),No,Calendar link
+DIM_ORDER,Sales_Channel,VARCHAR2(30),Digital sales channel,Mobile App,Mobile App/Web Portal/Marketplace Partner,No,No,No,Channel attribution
+DIM_ORDER,Payment_Method,VARCHAR2(30),Payment instrument used,UPI,UPI/Credit Card/Debit Card/Cash on Delivery/Net Banking,No,No,No,Payment mode
+DIM_ORDER,Total_Units,NUMBER(5),Total units purchased in order,2,>= 1,No,No,No,Denominator for Return Rate
+DIM_ORDER,Order_Value,NUMBER(12,2),Total order value in INR,24500.00,> 0,No,No,No,Denominator for Return Value %

@@ -1,0 +1,79 @@
+// ============================================================================
+// ShopSphere Product Return and Refund Analysis
+// Power BI DAX Measures
+// ============================================================================
+
+Total Orders =
+DISTINCTCOUNT ( 'dim_order'[Order_ID] )
+
+Total Products Sold =
+SUM ( 'dim_order'[Total_Units] )
+
+Total Sales Value (INR) =
+SUM ( 'dim_order'[Order_Value] )
+
+Total Return Requests =
+DISTINCTCOUNT ( 'fact_product_return'[Return_ID] )
+
+Returned Units =
+SUM ( 'fact_product_return'[Quantity] )
+
+Return Rate % =
+VAR _ReturnedUnits = [Returned Units]
+VAR _SoldUnits = [Total Products Sold]
+RETURN
+    DIVIDE ( _ReturnedUnits, _SoldUnits, 0 ) * 100
+
+Total Refund Amount =
+CALCULATE (
+    SUM ( 'fact_product_return'[Refund_Amount] ),
+    'fact_product_return'[Refund_Status] = "Completed"
+)
+
+Completed Refund Count =
+CALCULATE (
+    COUNTROWS ( 'fact_product_return' ),
+    'fact_product_return'[Refund_Status] = "Completed"
+)
+
+Average Refund Amount =
+DIVIDE ( [Total Refund Amount], [Completed Refund Count], 0 )
+
+Approved Return Requests =
+CALCULATE (
+    COUNTROWS ( 'fact_product_return' ),
+    'fact_product_return'[Return_Status] IN { "Approved", "Completed" }
+)
+
+Decided Return Requests =
+CALCULATE (
+    COUNTROWS ( 'fact_product_return' ),
+    'fact_product_return'[Return_Status] IN { "Approved", "Completed", "Rejected" }
+)
+
+Refund Completion Rate % =
+DIVIDE ( [Completed Refund Count], [Approved Return Requests], 0 ) * 100
+
+Return Approval Rate % =
+DIVIDE ( [Approved Return Requests], [Decided Return Requests], 0 ) * 100
+
+Average Days to Refund =
+CALCULATE (
+    AVERAGE ( 'fact_product_return'[Days_To_Refund] ),
+    'fact_product_return'[Refund_Status] = "Completed"
+)
+
+Return Value % =
+DIVIDE ( [Total Refund Amount], [Total Sales Value (INR)], 0 ) * 100
+
+Previous Period Returns =
+CALCULATE (
+    [Total Return Requests],
+    DATEADD ( 'dim_date'[Full_Date], -1, MONTH )
+)
+
+Monthly Growth % =
+VAR _Curr = [Total Return Requests]
+VAR _Prev = [Previous Period Returns]
+RETURN
+    DIVIDE ( _Curr - _Prev, _Prev, BLANK () ) * 100

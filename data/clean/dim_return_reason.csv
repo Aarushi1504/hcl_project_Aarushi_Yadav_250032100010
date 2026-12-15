@@ -1,0 +1,9 @@
+Reason_ID,Return_Reason,Reason_Category,Is_Controllable
+RSN-01,Defective Product,Quality,Yes
+RSN-02,Damaged During Delivery,Logistics,Yes
+RSN-03,Wrong Product Delivered,Logistics,Yes
+RSN-04,Size or Fit Issue,Sizing & Fit,Yes
+RSN-05,Product Not as Expected,Expectation,Yes
+RSN-06,Changed Mind,Buyer Remorse,No
+RSN-07,Late Delivery,Logistics,Yes
+RSN-08,Missing Components,Quality,Yes
